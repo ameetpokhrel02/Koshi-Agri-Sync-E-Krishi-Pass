@@ -1,0 +1,73 @@
+{
+  "appTitle": "Koshi Agri-Sync & E-Krishi Pass",
+  "govHeader": "Government of Nepal | Koshi Province",
+  "sovereigntyBadge": "Hosted in Nepal • Local Govt Ledger",
+  "onlineSynced": "Online • Synced",
+  "offlineQueued": "Offline Mode • {count} Queued",
+  "syncNow": "Sync Now",
+  "logout": "Sign Out",
+  "login": {
+    "title": "Koshi Agri-Sync Portal",
+    "subtitle": "Sovereign Agricultural Supply Chain & Municipal Revenue",
+    "phoneLabel": "Registered Mobile Number",
+    "passwordLabel": "Password",
+    "submit": "Sign In to Municipal Workspace",
+    "demoAccounts": "Demo Role Quick-Fill (Koshi@2083)",
+    "forgotPassword": "Forgot Password / Verify Email (Brevo OTP)"
+  },
+  "operator": {
+    "title": "Cooperative Weighing POS",
+    "kycLink": "Smart Farmer KYC (OCR)",
+    "farmerLookup": "Select or Search Farmer",
+    "cropSelect": "Select Crop",
+    "gradeSelect": "Quality Grade",
+    "netWeight": "Net Weight (kg)",
+    "ratePerKg": "Rate / kg (NPR)",
+    "recordLot": "Record Harvest Lot",
+    "manifestTitle": "Active Vehicle Load Manifest",
+    "vehicleNo": "Vehicle No.",
+    "driverName": "Driver Name",
+    "driverPhone": "Driver Phone",
+    "destinationHub": "Destination Terai Hub",
+    "generatePass": "Generate QR E-Krishi Pass",
+    "municipalTax": "Municipal Export Fee (0.5%)"
+  },
+  "kyc": {
+    "title": "Sovereign Local KYC & Document OCR",
+    "subtitle": "100% On-Premise PaddleOCR • Zero External Cloud Upload",
+    "uploadPrompt": "Capture or Upload Citizenship / PAN / NID",
+    "runOcr": "Single-Scan Auto-Complete Profile",
+    "lowConfidence": "Below 90% OCR Confidence — Verify Field",
+    "autoCompletedBanner": "Profile Auto-Completed & KYC Verified (≥90% Confidence)",
+    "saveFarmer": "Verify & Register Farmer"
+  },
+  "inspector": {
+    "title": "Highway Check-Post QR Verifier",
+    "vehiclesToday": "Vehicles Scanned",
+    "taxVerified": "Tax Verified (NPR)",
+    "flaggedVehicles": "Flagged / Alert",
+    "scanQr": "Scan E-Krishi Pass QR",
+    "manualVerify": "Verify Pass Payload",
+    "verifiedBanner": "TAX PAID • VERIFIED",
+    "flaggedBanner": "UNREGISTERED • FLAGGED",
+    "approveExit": "Approve Exit",
+    "flagSpotTax": "Flag / Issue Spot-Tax"
+  },
+  "admin": {
+    "title": "Municipal Executive Governance",
+    "dispatchMt": "Total Agri Dispatch (MT)",
+    "revenueNpr": "Transit Revenue (NPR)",
+    "activeHubs": "Active Hubs & Gates",
+    "verifiedFarmers": "Verified Farmers",
+    "wardHeatmap": "PostGIS Ward-Wise Crop & Revenue Map",
+    "exportCsv": "Export Audit CSV",
+    "exportPdf": "Export Audit PDF"
+  },
+  "wholesaler": {
+    "title": "Terai Wholesale Mandi Board",
+    "subtitle": "Live Hill Shipments En Route to Itahari, Dharan, Biratnagar & Birtamode",
+    "placeBid": "Reserve / Place Advance Bid",
+    "offeredRate": "Offered Rate (NPR/kg)",
+    "submitBid": "Confirm Lot Bid"
+  }
+}
