@@ -1,0 +1,40 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --font-jakarta: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+  --font-devanagari: 'Noto Sans Devanagari', 'Mangal', sans-serif;
+  --font-jetbrains: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
+  --brand-sovereign-green: #14532D;
+  --brand-civic-crimson: #B91C1C;
+  --brand-governance-navy: #1E3A8A;
+  --brand-terai-amber: #D97706;
+  --status-verified: #15803D;
+  --status-danger: #DC2626;
+  --surface-canvas: #F8FAFC;
+  --surface-card: #FFFFFF;
+  --ink-primary: #0F172A;
+  --ink-secondary: #475569;
+}
+
+body {
+  background-color: var(--surface-canvas);
+  color: var(--ink-primary);
+  font-family: var(--font-jakarta), var(--font-devanagari), sans-serif;
+  line-height: 1.5;
+}
+
+[data-locale="ne"] body,
+.font-nepali {
+  font-family: var(--font-devanagari), var(--font-jakarta), sans-serif;
+  line-height: 1.6;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.touch-target {
+  min-height: 48px;
+}

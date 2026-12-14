@@ -1,0 +1,25 @@
+# Environment & Secrets
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+.venv/
+venv/
+
+# Node / Next.js
+node_modules/
+frontend/.next/
+frontend/out/
+frontend/public/sw.js
+frontend/public/swe-worker-*.js
+*.tsbuildinfo
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+*.log
